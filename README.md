@@ -7,6 +7,7 @@ This project is an interactive **Netflix Dashboard** built using **Power BI**.
 It provides detailed insights into Netflix content including movies, TV shows, genres, ratings, and trends.
 
 The dashboard is designed to help users explore and analyze Netflix data in a simple, visual, and interactive way.
+![Dashboard Preview](zomato-restaurant-analysis.PNG) 
 
 ---
 
